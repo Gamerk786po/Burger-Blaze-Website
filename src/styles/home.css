@@ -1,0 +1,84 @@
+:root{--red:#D62300;--mustard:#FFB400;--bun:#E8902E;--brown:#3B1F10;--cream:#FFF4DC;--green:#2E7D32;}
+*{
+    margin: 0;
+    padding: 0
+}
+body{
+    overflow-x: clip;
+    background-color: var(--cream);
+}
+.nav-bar{
+    background-color:white;
+    width: 100vw;
+    height: auto;
+    display: flex;
+    padding: 5px;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 5rem;
+}
+.logo{
+    text-align: center;
+    color: var(--cream);
+    font-family: poppins;
+    font-weight: bold;
+    padding: 6px;
+    border-radius: 5px;
+    background-color: var(--red);
+}
+.order-button{
+    text-align: center;
+    color: white;
+    font-family: poppins;
+    font-weight: 500;
+    padding: 9px;
+    border-radius: 10px;
+    background-color: var(--red);
+}
+.navigation ul{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    list-style: none;
+    gap: 7px;
+}
+.navigation a{
+    font-family: poppins;
+    font-weight: 500;
+    text-decoration: none;
+    color: black;
+}
+.navigation a:hover{
+    cursor: pointer;
+    color: red;
+    text-decoration: underline var(--mustard);
+}
+.navigation a.active {
+  background-color: var(--red);
+  color: var(--cream);
+  font-weight: 600;
+}
+@media(min-width: 768px){
+    .nav-bar{
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 15px;
+    }
+    .navigation ul{
+        gap: 18px;
+    }
+}
+@media(min-width: 2560px){
+    body{
+        font-size: xx-large;
+    }
+    .nav-bar{
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 30px;
+    }
+    .navigation ul{
+        gap: 25px;
+    }
+}

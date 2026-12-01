@@ -1,0 +1,36 @@
+:root {
+  --red: #d62300;
+  --mustard: #ffb400;
+  --bun: #e8902e;
+  --brown: #3b1f10;
+  --cream: #fff4dc;
+  --green: #2e7d32;
+}
+.products-section {
+  margin: 2rem 2rem 0rem 2rem;
+}
+.products-section h1 {
+  color: var(--brown);
+  font-family: Bebas Neue;
+  font-size: 4rem;
+}
+.products-section p {
+  color: var(--brown);
+  font-family: poppins;
+}
+.products-grid {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .products-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    .fav-card {
+      flex: 1 1 calc(33.333% - 1rem);
+    }
+  }
+}

@@ -6,7 +6,7 @@
   --cream: #fff4dc;
   --green: #2e7d32;
 }
-* {
+*{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -64,11 +64,6 @@ body {
   cursor: pointer;
   color: red;
   text-decoration: underline var(--mustard);
-}
-.navigation a.active {
-  background-color: var(--red);
-  color: var(--cream);
-  font-weight: 600;
 }
 @media (min-width: 768px) {
   .nav-bar {

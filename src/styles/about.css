@@ -1,0 +1,270 @@
+/* Imported fonts */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+
+*
+{
+    margin: 0;
+    padding: 0;
+}
+body
+{
+    background-color: #FFF4D9;
+}
+header
+{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 99%;
+    height: 50px;
+
+}
+nav
+{
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+    /* background-color: blueviolet; */
+
+}
+nav a 
+{
+    text-decoration: none;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    /* background-color: aqua; */
+    font-size: 12px;
+    transition-duration: 0.3s;
+    border-bottom: 3px solid transparent;
+    padding: 5px;
+}
+nav a:hover, nav a:nth-child(2)
+{
+    color: red;
+    border-bottom: 3px solid red;
+
+}
+.Brand_name
+{
+    background-color: #D92300;
+    border-color: transparent;
+    color: white;
+    padding: 0 5px 5px 5px;
+    margin-left: 40px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    border-radius: 5px;
+    font-family: "Oswald", sans-serif;
+}
+.Place_order
+{
+    background-color: #D92300;
+    border-color: transparent;
+    color: white;
+    padding: 10px 10px 10px 10px;
+    margin-right: 40px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    border-radius: 5px;
+    border-radius: 30px;
+}
+.our_story
+{
+    display: flex;
+    justify-content: space-around;
+    height: 250px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+    column-gap: 10px;
+
+}
+.kitchen_pic
+{
+    width:300px;
+    height: 200px;
+    background-color: #E7A04A;
+    border-radius: 20px;
+}
+.story
+{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    /* height: 200px; */
+    /* text-align: center; */
+    flex-direction: column;
+    padding-bottom: 15px;
+}
+.story h2 {
+    font-family: "Oswald", sans-serif;
+    /* font-weight: bold; */
+    font-size: 42px;
+    font-weight: 400;
+    color: #3B1D12;
+    text-transform: uppercase;
+}
+.story h6
+{
+        font-family: 'Poppins', sans-serif;
+        color: #4A2B1E;
+        font-weight: normal;
+
+}
+.qualities
+{
+    display: flex;
+    flex-direction: row;
+    column-gap: 5px;
+    /* background-color; */
+    justify-content: space-around;
+    background-color: white;
+    padding: 15px 15px;
+    flex-wrap: wrap;
+    row-gap: 10px;
+}
+.qualities div
+{
+   background-color: #FFF4D9;
+    height: 60px;
+    width: 250px;
+    border-radius: 5px;
+    padding: 15px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.qualities div h5
+{
+    text-align: left;
+    font-family: 'Poppins', sans-serif;
+    font-weight: normal;
+    font-size: 12px;
+    color: #6d4838;
+}
+.qualities div h4
+{
+    font-family: "Oswald", sans-serif;
+    color: #D92300;
+    text-align: left;
+}
+.qualities_heading
+{
+    background-color: white;
+    padding: 15px;
+    font-family: "Oswald", sans-serif;
+    font-size: 23px;
+    font-weight: 500;
+
+}
+@media (max-width: 768px) {
+    nav {
+        display: none;
+    }
+    .our_story
+    {
+        /* flex-direction: column; */
+        align-items: center;
+        justify-content: center;
+        height: 400px;
+    }
+    .story h2
+    {
+        width: 100%;
+    }
+    .story h6
+    {
+        width: 100%;
+    }
+}
+.team
+{
+    height: 200px;
+    padding: 10px   ;
+    display: flex;
+    flex-direction:column;
+}
+.team h3
+{
+    margin-left: 10px;
+    padding: 15px;
+    font-family: "Oswald", sans-serif;
+    font-size: 23px;
+    font-weight: 500;
+}
+.members
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.members div
+{
+    height: 80px;
+    width: 80px;
+    border-radius: 60px;
+    background-color: #E7A04A;
+}
+.info
+{
+    flex-direction: column;
+    row-gap: 5px;
+
+}
+.info h5, .info h4
+{
+    text-align: center;
+}
+.info h5
+{
+    font-size: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: normal;
+}
+.info h4
+{
+    font-size: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+footer
+{
+    background-color: black;
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+        font-family: 'Poppins', sans-serif;
+
+}
+.address
+{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer_links a
+{
+    text-decoration: none;
+    /* display: flex; */
+    flex-direction: row;
+    color: white;
+
+    
+}
+footer
+{
+    display: flex;
+    align-items: center;
+
+}
+li
+{
+    list-style: circle;
+}
+

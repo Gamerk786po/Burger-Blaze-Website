@@ -33,3 +33,4 @@ project/
 │   └── └── products.css
 └── home.html
 └── README.md
+└── vercel.json

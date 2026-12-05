@@ -4,7 +4,7 @@ A multi-page web project for **Burger Blaze**, a flame-grilled burger and fast-f
 
 ## Group Members & Contributions
 
-* **Abdullah Adnan (`26F0658`)** — Created the Home (`src/home.html`) and Products (`src/pages/products.html`) pages
+* **Abdullah Adnan (`26F0658`)** — Created the Home (`home.html`) and Products (`src/pages/products.html`) pages
 * **Talha Sher (`26F-0646`)** — Created the About page (`src/pages/about.html`)
 * **Hassaan (`26F-0654`)** — Created the Contacts page (`src/pages/contacts.html`)
 
@@ -30,6 +30,6 @@ project/
 │   │   ├── about.css
 │   │   ├── contacts.css
 │   │   ├── home.css
-│   │   └── products.css
-│   └── home.html
+│   └── └── products.css
+└── home.html
 └── README.md
